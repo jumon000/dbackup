@@ -12,7 +12,7 @@ import (
 
 	_ "github.com/lib/pq"
 
-	"github.com/yourusername/dbackup/internal/config"
+	"github.com/jumon000/dbackup/dbackup/internal/config"
 )
 
 // PostgresConnector implements Connector for PostgreSQL databases.

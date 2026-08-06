@@ -1,0 +1,46 @@
+database:
+  type: postgres        # mysql | postgres | mongodb | sqlite
+  host: localhost
+  port: 5432
+  username: postgres
+  password: changeme
+  name: mydatabase
+  sslmode: disable       # postgres only
+
+backup:
+  type: full             # full | incremental | differential (only full is implemented so far)
+  compress: true
+  output_dir: ./backups
+  tables: []              # optional: limit backup to specific tables/collections
+
+storage:
+  type: local            # local | s3 | gcs | azure (s3/gcs/azure are not implemented yet)
+  local:
+    path: ./backups
+  s3:
+    bucket: my-db-backups
+    region: us-east-1
+    prefix: prod/
+    access_key: ""
+    secret_key: ""
+  gcs:
+    bucket: my-db-backups
+    prefix: prod/
+    credentials_file: ""
+  azure:
+    container: db-backups
+    account_name: ""
+    account_key: ""
+    prefix: prod/
+
+logging:
+  file_path: ./logs/dbackup.log
+  level: info             # debug | info | warn | error
+
+notification:
+  enabled: false
+  slack_webhook_url: ""
+
+schedule:
+  enabled: false
+  cron: "0 2 * * *"      # every day at 2 AM

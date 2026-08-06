@@ -6,7 +6,6 @@ import (
 	"io"
 
 	"github.com/jumon000/dbackup/dbackup/internal/config"
-	"github.com/jumon000/dbackup/dbackup/internal/db/sqlite"
 )
 
 // Connector is the contract every supported database type must satisfy.

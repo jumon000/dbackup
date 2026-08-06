@@ -1,0 +1,39 @@
+# Build artifacts
+*.exe
+*.exe~
+dbackup.exe
+/dbackup/dbackup
+
+# Local runtime output (created by running the tool, not part of the source)
+/backups/
+**/backups/
+/logs/
+**/logs/
+
+# Local config with real credentials — commit configs/config.example.yaml instead
+config.yaml
+**/config.yaml
+
+# Local/scratch databases used for manual testing
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor autosave / backup files
+*.save
+*.bak
+*~
+
+# Go tooling
+/vendor/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local-only settings (machine-specific permissions)
+.claude/settings.local.json
